@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 680 38" width="680" height="38" role="img" aria-label="Full Stack, Systems &amp; DevOps · Multidisciplinary Artist · Open Core">
+  <defs>
+    <clipPath id="reveal1">
+      <rect x="170" y="0" width="0" height="38">
+        <animate attributeName="width" values="0;340;340;0;0" keyTimes="0;0.12;0.28;0.33;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="reveal2">
+      <rect x="75" y="0" width="0" height="38">
+        <animate attributeName="width" values="0;0;530;530;0;0" keyTimes="0;0.333;0.46;0.62;0.666;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+    <clipPath id="reveal3">
+      <rect x="95" y="0" width="0" height="38">
+        <animate attributeName="width" values="0;0;490;490;0" keyTimes="0;0.666;0.79;0.95;1" dur="12s" repeatCount="indefinite" />
+      </rect>
+    </clipPath>
+  </defs>
+
+  <style>
+    .line {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 16px;
+      font-weight: 500;
+      fill: #38bdf8;
+    }
+  </style>
+
+  <g clip-path="url(#reveal1)">
+    <text x="340" y="24" text-anchor="middle" class="line">Full Stack, Systems &amp; DevOps</text>
+  </g>
+
+  <g clip-path="url(#reveal2)">
+    <text x="340" y="24" text-anchor="middle" class="line">Multidisciplinary Artist · Solis &amp; Lunae Production</text>
+  </g>
+
+  <g clip-path="url(#reveal3)">
+    <text x="340" y="24" text-anchor="middle" class="line">Open Core · Sovereign Tools · AI &amp; Automation</text>
+  </g>
+</svg>
