@@ -47,7 +47,7 @@ Interested in discussing a technical project, self-hosted architecture, LensPriv
 * Official Website (Dev): yvi.solisandlunae.fr
 * TikTok (Full Stack Creator): @yohann.studio
 * Instagram (LensPrivate): @lensprivatepro
-* Location: Isère, France
+* Location: France
 <p align="center">
   <img src="./assets/footer.svg" alt="Own Your Stack · Ship With Craft" width="100%" />
 </p>
