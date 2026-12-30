@@ -1,0 +1,270 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 320" width="100%" height="320" role="img" aria-label="YVI Dual Mind — Engineering and Creativity">
+  <defs>
+    
+    <linearGradient id="techGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#818cf8" />
+    </linearGradient>
+
+    <linearGradient id="artGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="55%" stop-color="#f472b6" />
+      <stop offset="100%" stop-color="#a855f7" />
+    </linearGradient>
+
+    <linearGradient id="bridgeGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#e2e8f0" />
+      <stop offset="100%" stop-color="#f59e0b" />
+    </linearGradient>
+
+    <radialGradient id="techGlow" cx="38%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="artGlow" cx="62%" cy="50%" r="34%">
+      <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.16" />
+      <stop offset="55%" stop-color="#a855f7" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <radialGradient id="coreGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.9" />
+      <stop offset="40%" stop-color="#38bdf8" stop-opacity="0.45" />
+      <stop offset="75%" stop-color="#f59e0b" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
+
+    <pattern id="techGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.8" fill="#38bdf8" fill-opacity="0.14" />
+    </pattern>
+
+    <filter id="glowSoft" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="blur" />
+      <feMerge>
+        <feMergeNode in="blur" />
+        <feMergeNode in="SourceGraphic" />
+      </feMerge>
+    </filter>
+  </defs>
+
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+    .flow-tech {
+      stroke-dasharray: 6 12;
+      animation: flowLeft 3.4s linear infinite;
+    }
+    .flow-art {
+      stroke-dasharray: 8 14;
+      animation: flowRight 3.8s linear infinite;
+    }
+    .pulse-a { animation: nodePulse 2.8s ease-in-out infinite; }
+    .pulse-b { animation: nodePulse 3.4s ease-in-out 0.9s infinite; }
+    .pulse-c { animation: nodePulse 3.1s ease-in-out 1.7s infinite; }
+    .wave-float { animation: waveBreathe 5.5s ease-in-out infinite; }
+
+    @keyframes flowLeft {
+      from { stroke-dashoffset: 36; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes flowRight {
+      from { stroke-dashoffset: 0; }
+      to { stroke-dashoffset: 44; }
+    }
+    @keyframes nodePulse {
+      0%, 100% { opacity: 0.55; }
+      50% { opacity: 1; }
+    }
+    @keyframes waveBreathe {
+      0%, 100% { opacity: 0.16; }
+      50% { opacity: 0.36; }
+    }
+  </style>
+
+  
+  <rect x="1" y="1" width="898" height="318" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1.5" />
+
+  
+  <rect x="2" y="2" width="448" height="316" rx="13" fill="url(#techGrid)" opacity="0.65" />
+  <rect x="2" y="2" width="896" height="316" rx="13" fill="url(#techGlow)" />
+  <rect x="2" y="2" width="896" height="316" rx="13" fill="url(#artGlow)" />
+
+  
+  <g fill="none" stroke="url(#artGrad)" stroke-width="1" class="wave-float">
+    <path d="M 470 72 C 560 40, 680 105, 865 68" />
+    <path d="M 470 160 C 575 122, 695 202, 865 154" />
+    <path d="M 470 248 C 570 218, 690 278, 865 236" />
+  </g>
+
+  
+  <line x1="450" y1="32" x2="450" y2="274" stroke="url(#bridgeGrad)" stroke-width="1" stroke-dasharray="2 6" opacity="0.35" />
+
+  
+  <text x="36" y="38" fill="#38bdf8" font-size="10.5" font-weight="600" letter-spacing="2.4" class="mono">LOGIC · ARCHITECTURE</text>
+  <text x="864" y="38" text-anchor="end" fill="#f59e0b" font-size="10.5" font-weight="600" letter-spacing="2.4" class="mono">CREATION · VISION</text>
+
+  
+  <g id="left-hemisphere">
+    
+    <path d="M 440 66 L 394 56 L 340 66 L 296 96 L 268 140 L 266 188 L 292 232 L 342 256 L 396 258 L 440 244" fill="#38bdf8" fill-opacity="0.04" stroke="url(#techGrad)" stroke-width="1.8" stroke-linejoin="round" />
+
+    
+    <g fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.32">
+      <path d="M 394 56 L 395 92 L 340 66" />
+      <path d="M 296 96 L 342 108 L 395 92 L 412 134" />
+      <path d="M 268 140 L 310 148 L 342 108 L 362 154 L 412 134" />
+      <path d="M 266 188 L 310 148 L 312 198 L 362 154 L 366 212" />
+      <path d="M 292 232 L 312 198 L 342 256 L 366 212 L 410 198 L 396 258" />
+      <path d="M 362 154 L 410 198" />
+    </g>
+
+    
+    <g fill="none" stroke="#38bdf8" stroke-width="1.6" filter="url(#glowSoft)">
+      <path id="techPath1" class="flow-tech" d="M 296 96 L 342 108 L 395 92 L 412 134 L 450 160" />
+      <path id="techPath2" class="flow-tech" d="M 268 140 L 310 148 L 362 154 L 450 160" />
+      <path id="techPath3" class="flow-tech" d="M 292 232 L 312 198 L 366 212 L 410 198 L 450 160" />
+    </g>
+
+    
+    <circle r="2.6" fill="#e0f2fe" filter="url(#glowSoft)">
+      <animateMotion dur="3.6s" repeatCount="indefinite" path="M 296 96 L 342 108 L 395 92 L 412 134 L 450 160" />
+    </circle>
+    <circle r="2.4" fill="#38bdf8" filter="url(#glowSoft)">
+      <animateMotion dur="2.9s" begin="1.1s" repeatCount="indefinite" path="M 268 140 L 310 148 L 362 154 L 450 160" />
+    </circle>
+    <circle r="2.4" fill="#818cf8" filter="url(#glowSoft)">
+      <animateMotion dur="3.9s" begin="0.5s" repeatCount="indefinite" path="M 292 232 L 312 198 L 366 212 L 410 198 L 450 160" />
+    </circle>
+
+    
+    <g fill="#0d1117" stroke="#38bdf8" stroke-width="1.6">
+      <circle cx="395" cy="92" r="3.6" class="pulse-a" />
+      <circle cx="342" cy="108" r="3.4" class="pulse-b" />
+      <circle cx="310" cy="148" r="3.6" class="pulse-c" />
+      <circle cx="362" cy="154" r="4.2" class="pulse-a" />
+      <circle cx="412" cy="134" r="3.2" class="pulse-b" />
+      <circle cx="312" cy="198" r="3.4" class="pulse-a" />
+      <circle cx="366" cy="212" r="3.6" class="pulse-c" />
+      <circle cx="410" cy="198" r="3.2" class="pulse-b" />
+    </g>
+  </g>
+
+  
+  <g id="right-hemisphere">
+    
+    <path d="M 460 66 C 510 50, 578 62, 612 100 C 644 138, 644 194, 610 232 C 574 266, 510 268, 460 244" fill="#f59e0b" fill-opacity="0.045" stroke="url(#artGrad)" stroke-width="1.8" stroke-linecap="round" />
+
+    
+    <g fill="none" stroke="url(#artGrad)" stroke-width="1.1" stroke-opacity="0.35">
+      <path d="M 488 94 C 520 74, 560 88, 584 114" />
+      <path d="M 490 134 C 526 116, 570 128, 608 152" />
+      <path d="M 488 188 C 530 168, 572 184, 604 202" />
+      <path d="M 504 226 C 542 238, 582 222, 604 202" />
+      <path d="M 538 106 C 556 142, 540 184, 558 218" />
+      <path d="M 584 114 C 600 144, 594 176, 582 214" />
+    </g>
+
+    
+    <g fill="none" stroke="url(#artGrad)" stroke-width="1.6" filter="url(#glowSoft)">
+      <path class="flow-art" d="M 450 160 C 484 134, 520 104, 584 114" />
+      <path class="flow-art" d="M 450 160 C 502 152, 554 146, 616 156" />
+      <path class="flow-art" d="M 450 160 C 490 190, 536 226, 604 202" />
+    </g>
+
+    
+    <circle r="2.6" fill="#fef3c7" filter="url(#glowSoft)">
+      <animateMotion dur="3.8s" repeatCount="indefinite" path="M 450 160 C 484 134, 520 104, 584 114" />
+    </circle>
+    <circle r="2.5" fill="#f472b6" filter="url(#glowSoft)">
+      <animateMotion dur="3.1s" begin="0.8s" repeatCount="indefinite" path="M 450 160 C 502 152, 554 146, 616 156" />
+    </circle>
+    <circle r="2.4" fill="#c084fc" filter="url(#glowSoft)">
+      <animateMotion dur="4.1s" begin="1.4s" repeatCount="indefinite" path="M 450 160 C 490 190, 536 226, 604 202" />
+    </circle>
+
+    
+    <g filter="url(#glowSoft)">
+      <circle cx="504" cy="96" r="3.4" fill="#f59e0b" class="pulse-b" />
+      <circle cx="554" cy="112" r="4.0" fill="#f472b6" class="pulse-a" />
+      <circle cx="584" cy="114" r="3.0" fill="#fbbf24" class="pulse-c" />
+      <circle cx="540" cy="156" r="4.2" fill="#f59e0b" class="pulse-c" />
+      <circle cx="606" cy="156" r="3.4" fill="#c084fc" class="pulse-a" />
+      <circle cx="510" cy="194" r="3.4" fill="#f472b6" class="pulse-b" />
+      <circle cx="558" cy="216" r="3.8" fill="#a855f7" class="pulse-a" />
+      <circle cx="600" cy="202" r="3.2" fill="#fbbf24" class="pulse-c" />
+    </g>
+  </g>
+
+  
+  <g id="core-nexus">
+    <circle cx="450" cy="160" r="44" fill="url(#coreGlow)" />
+
+    
+    <circle cx="450" cy="160" r="34" fill="none" stroke="url(#bridgeGrad)" stroke-width="1.2" stroke-dasharray="10 8 3 8" opacity="0.75">
+      <animateTransform attributeName="transform" type="rotate" from="0 450 160" to="360 450 160" dur="18s" repeatCount="indefinite" />
+    </circle>
+
+    
+    <g>
+      <path d="M 450 135 A 25 25 0 0 0 450 185" fill="none" stroke="#38bdf8" stroke-width="2" stroke-linecap="round" />
+      <path d="M 450 135 A 25 25 0 0 1 450 185" fill="none" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" />
+      <animateTransform attributeName="transform" type="rotate" from="360 450 160" to="0 450 160" dur="12s" repeatCount="indefinite" />
+    </g>
+
+    
+    <circle cx="450" cy="160" r="19" fill="#0d1117" stroke="url(#bridgeGrad)" stroke-width="1.6" />
+    <text x="450" y="164" text-anchor="middle" fill="#f8fafc" font-size="11.5" font-weight="700" letter-spacing="1.6" class="mono">YVI</text>
+  </g>
+
+  
+  <g class="mono" font-size="10.5" font-weight="600">
+    
+    <g fill="none" stroke="#38bdf8" stroke-width="1" stroke-opacity="0.45">
+      <path d="M 198 92 L 246 92 L 296 96" />
+      <path d="M 198 142 L 268 140" />
+      <path d="M 198 192 L 266 188" />
+      <path d="M 198 242 L 246 242 L 292 232" />
+    </g>
+
+    <rect x="36" y="79" width="162" height="26" rx="6" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="117" y="96" text-anchor="middle" fill="#e0f2fe" letter-spacing="0.8">FULL-STACK &amp; WEB</text>
+
+    <rect x="36" y="129" width="162" height="26" rx="6" fill="#161b22" stroke="#38bdf8" stroke-opacity="0.45" />
+    <text x="117" y="146" text-anchor="middle" fill="#e0f2fe" letter-spacing="0.8">LINUX · DEVOPS</text>
+
+    <rect x="36" y="179" width="162" height="26" rx="6" fill="#161b22" stroke="#818cf8" stroke-opacity="0.5" />
+    <text x="117" y="196" text-anchor="middle" fill="#e0f2fe" letter-spacing="0.8">LOCAL AI &amp; AUTO</text>
+
+    <rect x="36" y="229" width="162" height="26" rx="6" fill="#161b22" stroke="#818cf8" stroke-opacity="0.5" />
+    <text x="117" y="246" text-anchor="middle" fill="#e0f2fe" letter-spacing="0.8">OPEN CORE</text>
+  </g>
+
+  
+  <g class="mono" font-size="10.5" font-weight="600">
+    
+    <g fill="none" stroke="url(#artGrad)" stroke-width="1" stroke-opacity="0.5">
+      <path d="M 702 92 C 668 92, 646 96, 612 100" />
+      <path d="M 702 142 C 674 142, 656 146, 636 148" />
+      <path d="M 702 192 C 674 192, 656 194, 634 196" />
+      <path d="M 702 242 C 668 242, 644 238, 610 232" />
+    </g>
+
+    <rect x="702" y="79" width="162" height="26" rx="6" fill="#161b22" stroke="#f59e0b" stroke-opacity="0.5" />
+    <text x="783" y="96" text-anchor="middle" fill="#fef3c7" letter-spacing="0.8">PHOTOGRAPHY</text>
+
+    <rect x="702" y="129" width="162" height="26" rx="6" fill="#161b22" stroke="#f472b6" stroke-opacity="0.5" />
+    <text x="783" y="146" text-anchor="middle" fill="#fce7f3" letter-spacing="0.8">MUSIC &amp; AUDIO</text>
+
+    <rect x="702" y="179" width="162" height="26" rx="6" fill="#161b22" stroke="#c084fc" stroke-opacity="0.5" />
+    <text x="783" y="196" text-anchor="middle" fill="#f3e8ff" letter-spacing="0.8">STORYTELLING</text>
+
+    <rect x="702" y="229" width="162" height="26" rx="6" fill="#161b22" stroke="#a855f7" stroke-opacity="0.5" />
+    <text x="783" y="246" text-anchor="middle" fill="#f3e8ff" letter-spacing="0.8">3D &amp; VIDEO</text>
+  </g>
+
+  
+  <text x="450" y="298" text-anchor="middle" fill="#8b949e" font-size="9.5" letter-spacing="2.2" class="mono">
+    SOLIS &amp; LUNAE MIND MAP · WHERE SOVEREIGN ENGINEERING MEETS CREATIVE CRAFT
+  </text>
+</svg>
