@@ -5,7 +5,7 @@
 <h2 align="center">Hi there! I'm Yohann Vingadassalon (YVI) 👋</h2>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3200&pause=1100&color=38BDF8¢er=true&vCenter=true&width=580&lines=Full+Stack%2C+Systems+%26+DevOps;Multidisciplinary+Artist+%C2%B7+Solis+%26+Lunae+Production;Open+Core+%C2%B7+Sovereign+Tools+%C2%B7+AI+%26+Automation" alt="Typing SVG" />
+  <img src="./assets/typing.svg" alt="Full Stack, Systems & DevOps · Multidisciplinary Artist · Open Core" />
 </p>
 
 ---
